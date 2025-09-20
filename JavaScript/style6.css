@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+height: 100%;
+width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+#nav{
+    height: 90px;
+    width: 100%;
+    /* background-color: brown; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 40px;
+
+}
+#nav2{
+    /* background-color: burlywood; */
+    height: 70px;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding-right: 60px;
+}
+#nav2 h2{
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* font-weight: 70%; */
+}
+#nav h1{
+    padding-left: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#center{
+    height: 100%;
+    width: 100%;
+    /* background-color: cadetblue; */
+    display: flex;
+    
+    /* justify-content: space-between; */
+}
+#center img{
+    /* padding-bottom: 80px; */
+    height: 80%;
+    width: 50%;
+    right: 0%;
+    position: absolute;
+}
+#cent1{
+    height: 50px;
+    /* background-color: aqua; */
+    width: 45%;
+    /* justify-content: ; */
+    /* padding-top: 20px;
+    padding-le: 30px; */
+    /* display: fl; */
+
+}
+#cent1 h1{
+    font-size: 70px;
+    line-height: 70px;
+    padding-left: 90px;
+    padding-top: 90px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* padding-left: 40px; */
+    /* display: inline-block; */
+
+}
+#cent1 #word{
+    color: rgb(234, 43, 75);
+    
+
+}
+#cent1 p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* line-height: 20px; */
+    /* padding-bottom: 90mpx; */
+    /* margin-bottom: 200px; */
+    /* margin-bottom: 30%; */
+   margin-top: 30px;
+    padding-left: 90px;
+    /* padding: 90px; */
+    font-size: 20px;
+}
+#cent1 button{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 10px;
+    /* padding-left: 90px; */
+    margin-left: 90px;
+    margin-top: 30px;
+   background-color:  rgb(234, 43, 75); ;
+   font-size: 20px;
+   border: none;
+   color: white;
+   border-radius: 4px;
+}
+#bottom{
+    height: 70%;
+    width: 100%;
+    background-color: brown;
+}

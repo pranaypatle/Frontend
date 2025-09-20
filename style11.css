@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#box1{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    position: absolute;
+    animation-name: anim;
+    animation-duration: 2s;
+    animation-delay: 1s;
+}
+@keyframes anim {
+    from{
+        left: 0;
+        background-color: aqua;
+        top: 0;
+        border-radius: 0;
+        rotate: 0%;
+    }
+    to{
+        left: 50%;
+        background-color: green;
+        top: 40%;
+        border-radius: 50%;
+        rotate: 360 degree;
+    }
+    
+}

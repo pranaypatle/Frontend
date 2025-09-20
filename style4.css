@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 50px;
+    opacity: 0.9;
+
+    height: 80px;
+    width: 100%;
+    background-color: red;
+}
+#cube1{
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+}
+#cube2{
+    width: 30px;
+    height: 30px;
+    background-color:black;
+}
+#cube3{
+    width: 30px;
+    height: 30px;
+    background-color: blue;
+}
+

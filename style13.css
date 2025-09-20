@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+ height: 50%;   
+ width: 20%;
+ position: absolute;
+ background-color: blanchedalmond;
+ left: 60%;
+ top: 30%;
+ border-radius: 20px;
+ display: flex;
+ position: relative;
+}
+#circle{
+    height: 10%;
+    width: 20%;
+    background-color: green;
+    /* border-radius: 20px; */
+    position: absolute;
+}
